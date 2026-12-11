@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dandu Amrutesh – Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+
+<header class="topbar">
+ <a class="logo" href="#top" aria-label="DA home"><span class="ch" style="--i:0"><i>DANDU</i><i aria-hidden="true">D</i></span><span class="ch" style="--i:1"><i>AMRUTESH</i><i aria-hidden="true">A</i></span><span class="ch" style="--i:2;color:var(--gold)"></span></a>
+ <a class="open-work" href="#contact"><span class="dot"></span>Open to work</a>
+</header>
+
+<nav class="dock-nav" aria-label="Main">
+  <a href="#top" class="dock-item">
+    <span class="dock-icon">⌂</span>
+    <span class="dock-label">Home</span>
+  </a>
+
+  <a href="#stack" class="dock-item">
+    <span class="dock-icon">▦</span>
+    <span class="dock-label">Stack</span>
+  </a>
+
+  <a href="#work" class="dock-item">
+    <span class="dock-icon">▣</span>
+    <span class="dock-label">Projects</span>
+  </a>
+
+  <a href="#stats" class="dock-item">
+    <span class="dock-icon">◷</span>
+    <span class="dock-label">Numbers</span>
+  </a>
+
+  <a href="#contact" class="dock-item">
+    <span class="dock-icon">✉</span>
+    <span class="dock-label">Contact</span>
+  </a>
+</nav>
+
+<section id="top">
+ <div class="bg" aria-hidden="true">DANDU</div>
+ <h1 class="hero-heading"> <span class="o text-effect" id="heroText">Full STACK DEVELOPER.</span></h1>
+ <p class="lead">I build responsive React front ends and the Node.js APIs behind them. I like clean UI, secure back ends and small details that make a page feel alive.</p>
+ <div class="btns"><a class="btn p" href="#work">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+<div class="premium-card">
+
+  <div class="profile-info">
+
+    <div class="info-item">
+      <p>ROLE</p>
+      <h3>Full Stack Developer</h3>
+    </div>
+
+    <div class="info-item">
+      <p>DEGREE</p>
+      <h3>B.Tech ECE</h3>
+    </div>
+
+    <div class="info-item">
+      <p>LANGUAGES</p>
+      <h3>English · Hindi · Telugu</h3>
+    </div>
+
+  </div>
+
+  <div class="card-footer">
+    <span>BUILDING DIGITAL EXPERIENCES</span>
+    <span>↗</span>
+  </div>
+
+</div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>PostgreSQL</span><span>GSAP</span><span>JWT</span><span>REST APIs</span><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>PostgreSQL</span><span>GSAP</span><span>JWT</span><span>REST APIs</span></div></div>
+
+<section id="stack" class="right">
+ <h2>Four layers. <span class="o">One dev.</span></h2>
+ <p class="lead">From the button you click to the database row it saves.</p>
+ <div class="grid g4" style="text-align:left">
+  <div class="card rv"><p class="mono">Frontend</p><h3>The face</h3><p>React Hooks, React Router, reusable components, responsive design, GSAP animation.</p><div class="tags"><i>React</i><i>HTML5</i><i>CSS3</i><i>GSAP</i><i>Axios</i></div></div>
+  <div class="card rv"><p class="mono">Backend</p><h3>The brain</h3><p>REST APIs, JWT login, bcrypt password hashing and custom middleware.</p><div class="tags"><i>Node.js</i><i>Express</i><i>JWT</i><i>bcrypt</i></div></div>
+  <div class="card rv"><p class="mono">Databases</p><h3>The memory</h3><p>Document and relational data, from schema design to queries.</p><div class="tags"><i>MongoDB</i><i>PostgreSQL</i><i>SQL</i></div></div>
+  <div class="card rv"><p class="mono">Tools</p><h3>The toolbox</h3><p>Version control, API testing and continuous deployment.</p><div class="tags"><i>Git</i><i>GitHub</i><i>Postman</i><i>Vercel</i></div></div>
+ </div>
+ <p class="mono" style="margin-top:18px">Languages: JavaScript, TypeScript, Python, Java, SQL</p>
+</section>
+
+<section id="work">
+ <h2>Selected <span class="o">work.</span></h2>
+ <div class="grid work">
+  <article class="card rv pcard"><span class="num" aria-hidden="true">01</span><p class="mono">Full stack · AI</p><h3>Resume Analyzer</h3>
+   <ul><li>Analyzes resumes against job descriptions with the Groq AI API and returns personal feedback.</li><li>Handles PDF upload, ATS scoring and resume history behind JWT-secured REST APIs.</li><li>Processes up to 100 resumes per hour.</li></ul>
+   <div class="tags"><i>React</i><i>Node</i><i>Express</i><i>MongoDB</i><i>JWT</i></div></article>
+  <article class="card rv pcard"><span class="num" aria-hidden="true">02</span><p class="mono">Frontend · Animation</p><h3>Portfolio Website</h3>
+   <ul><li>Responsive React site built from reusable components.</li><li>GSAP animations for scroll and interaction.</li><li>Deployed on Vercel with GitHub continuous deployment.</li></ul>
+   <div class="tags"><i>React</i><i>GSAP</i><i>Vercel</i></div></article>
+  <article class="card rv pcard"><span class="num" aria-hidden="true">03</span><p class="mono">Frontend · API</p><h3>Live Weather App</h3>
+   <ul><li>Shows real-time weather from external REST APIs.</li><li>Uses async calls with clear error handling.</li><li>Used by 23 people.</li></ul>
+   <div class="tags"><i>HTML</i><i>CSS</i><i>JavaScript</i></div></article>
+ </div>
+</section>
+
+<section id="stats">
+ <h2>Small run. <span class="o">Real numbers.</span></h2>
+ <div class="grid stats">
+  <div class="card stat rv scard"><i class="ping" aria-hidden="true"></i><b data-count="100">100</b><p class="mono">resumes per hour in Resume Analyzer</p></div>
+  <div class="card stat rv scard"><i class="ping" aria-hidden="true"></i><b data-count="3">3</b><p class="mono">projects built and shipped</p></div>
+  <div class="card stat rv scard"><i class="ping" aria-hidden="true"></i><b data-count="10">10</b><p class="mono">bugs found and fixed in testing</p></div>
+  <div class="card stat rv scard"><i class="ping" aria-hidden="true"></i><b data-count="23">23</b><p class="mono">people using my weather app</p></div>
+ </div>
+</section>  
+
+<section id="contact">
+ <h2>Let’s <span class="o">build.</span></h2>
+ <p class="lead">I’m looking for a developer role where I can ship polished, user-friendly products. Send me a message.</p>
+
+ <div class="term" id="term">
+  <div class="term-bar">
+   <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+   <span class="term-title">amrutesh@portfolio:~/contact</span>
+   <span class="term-status"><i class="live" aria-hidden="true"></i>ONLINE</span>
+  </div>
+
+  <p class="cmd"><span class="pr">$</span><span class="typed" data-text="cat contact.txt"></span><span class="caret" aria-hidden="true"></span></p>
+
+  <ul class="rows">
+   <li style="--r:0"><a class="row" href="mailto:amruteshd636@gmail.com"><span class="k">01 EMAIL</span><span class="v">amruteshd636@gmail.com</span><span class="act">↗</span></a><button class="copy" type="button" data-copy="amruteshd636@gmail.com" aria-label="Copy email">COPY</button></li>
+   <li style="--r:1"><a class="row" href="tel:+919441764518"><span class="k">02 PHONE</span><span class="v">+91 94417 64518</span><span class="act">↗</span></a><button class="copy" type="button" data-copy="+919441764518" aria-label="Copy phone number">COPY</button></li>
+   <li style="--r:2"><div class="row static"><span class="k">03 BASE</span><span class="v">Rayadurg, Andhra Pradesh</span><span class="act">◎</span></div></li>
+   <li style="--r:3"><a class="row" href="https://github.com/Amrutesh655" target="_blank" rel="noopener" id="gh"><span class="k">04 GITHUB</span><span class="v">https://github.com/Amrutesh655</span><span class="act">↗</span></a></li>
+   <li style="--r:4"><a class="row" href="https://www.linkedin.com/in/amrutesh-dandu-59714b288/" target="_blank" rel="noopener" id="li"><span class="k">05 LINKEDIN</span><span class="v">https://www.linkedin.com/in/amrutesh-dandu-59714b288/</span><span class="act">↗</span></a></li>
+  </ul>
+
+  <div class="term-foot">
+   <span>IST <b id="ist">--:--:--</b></span>
+   <span>STATUS: OPEN TO WORK</span>
+  </div>
+ </div>
+
+ <div class="btns"><a class="btn p" href="mailto:amruteshd636@gmail.com">Send me a message</a></div>
+</section>
+
+<footer class="mono">© 2026 Dandu Amrutesh. Built with React-style thinking, Three.js and GSAP.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
