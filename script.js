@@ -31,11 +31,11 @@
 (function(){
 if(window.gsap&&window.ScrollTrigger){gsap.registerPlugin(ScrollTrigger);
  document.querySelectorAll('.rv').forEach(function(e,i){gsap.from(e,{y:36,opacity:0,duration:.7,delay:(i%4)*.06,scrollTrigger:{trigger:e,start:'top 90%'}})});
- var h=document.querySelector('h1');gsap.from(h,{y:60,opacity:0,duration:1.1,ease:'power3.out'});
- document.querySelectorAll('[data-n]').forEach(function(e){var o={v:0},n=+e.dataset.n;gsap.to(o,{v:n,duration:1.4,ease:'power2.out',scrollTrigger:{trigger:e,start:'top 90%'},onUpdate:function(){e.textContent=Math.round(o.v)}})});
+ var h=document.querySelector('h1');if(h)gsap.from(h,{y:60,opacity:0,duration:1.1,ease:'power3.out'});
 }
 if(!window.THREE)return;
-var cv=document.getElementById('c'),R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+var cv=document.getElementById('c'),R;
+try{R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(err){return}
 R.setPixelRatio(Math.min(devicePixelRatio,2));
 var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(32,1,.1,50);C.position.set(0,1.6,9);C.lookAt(0,1.3,0);
 S.add(new THREE.HemisphereLight(0xfff3e0,0x5b3a24,.95));
@@ -63,6 +63,7 @@ sz();addEventListener('resize',sz);addEventListener('load',sz);
 addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5});
 var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function T(){
+ if(!secs.length){requestAnimationFrame(T);return}
  var pos=scrollY+innerHeight*.5,i=0,c=function(n){return secs[n][0]+secs[n][1]/2};
  for(var j=0;j<secs.length;j++)if(c(j)<=pos)i=j;
  var n2=Math.min(i+1,secs.length-1),t=i===n2?0:Math.min(1,Math.max(0,(pos-c(i))/(c(n2)-c(i))));
@@ -137,41 +138,6 @@ setInterval(function(){l.classList.add('roll');setTimeout(function(){l.classList
 
     card.style.setProperty("--mouse-x", `${e.clientX - rect.left}px`);
     card.style.setProperty("--mouse-y", `${e.clientY - rect.top}px`);
-  });
-})();
-
-// PREMIUM INFO CARD ANIMATION
-
-(function () {
-  const card = document.querySelector(".card.info");
-
-  if (!card) return;
-
-  // Scroll reveal
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        card.classList.add("visible");
-        observer.unobserve(card);
-      }
-    });
-  }, { threshold: 0.15 });
-
-  observer.observe(card);
-
-  // Mouse-following spotlight
-  card.addEventListener("mousemove", (e) => {
-    const rect = card.getBoundingClientRect();
-
-    card.style.setProperty(
-      "--mouse-x",
-      `${e.clientX - rect.left}px`
-    );
-
-    card.style.setProperty(
-      "--mouse-y",
-      `${e.clientY - rect.top}px`
-    );
   });
 })();
 
@@ -537,7 +503,7 @@ setInterval(function(){l.classList.add('roll');setTimeout(function(){l.classList
         var t = document.createElement('textarea');
         t.value = txt; t.style.position = 'fixed'; t.style.opacity = '0';
         document.body.appendChild(t); t.select();
-        try { document.execCommand('copy'); ok(); } catch (e) {}
+        try { document.execCommand('copy'); ok(); } catch (e) { /* copy not supported */ }
         document.body.removeChild(t);
       }
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(ok, fallback);
